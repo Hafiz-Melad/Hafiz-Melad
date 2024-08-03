@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Hafiz-Melad
 - 👀 I’m interested in Web Development
-- 🌱 I’m currently learning JavaScript
 - 💞️ I’m looking to collaborate on Github
 - 📫 You can reach me through Email or Contact Number
 <!---
